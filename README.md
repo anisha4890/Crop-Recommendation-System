@@ -34,27 +34,22 @@ This project helps users identify suitable crops using important soil and weathe
 - HTML
 - Android Studio
 - Jupyter Notebook
-
+- 
 ## 📁 Project Structure
 
-```text
 Crop-Recommendation-System/
 │
-├── Web-App/
-│   ├── app.py
-│   ├── templates/
-│   │   └── index.html
-│   ├── model.pkl
-│   ├── standscaler.pkl
-│   ├── minmaxscaler.pkl
-│   ├── Crop_Recommendation.csv
-│   └── requirements.txt
+├── templates/
+│   └── index.html
 │
-├── Android-App/
-│
-├── Notebook/
-│   └── Crop_Recommendation_System.ipynb
-│
+├── app.py
+├── Crop_Recommendation.csv
+├── model.pkl
+├── standscaler.pkl
+├── minmaxscaler.pkl
+├── requirements.txt
+├── Crop_Recommendation_System.ipynb
+├── Android-App (2).zip
 └── README.md
 ```
 
